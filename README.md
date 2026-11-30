@@ -14,6 +14,7 @@ I work across **cybersecurity, software development, web development and data an
 
 | Project | What it does | Tech |
 |---|---|---|
+| [phishcheck](https://github.com/naname3108/phishcheck) · [live demo](https://naname3108.github.io/phishcheck/) | Web app that checks a link for phishing and explains why, without opening it | JavaScript, Flask, scikit-learn |
 | [phishing-detection](https://github.com/naname3108/phishing-detection) | Detects phishing URLs (F1 0.996) and emails (F1 0.976), then turns the models into a red-flag checklist for employees | Python, scikit-learn, TF-IDF |
 | [xai-intrusion-detection](https://github.com/naname3108/xai-intrusion-detection) | LSTM intrusion detector on NSL-KDD, explained with LIME, SHAP, LEMNA and CF-SHAP | TensorFlow, SHAP, LIME |
 | [student-dropout-prediction](https://github.com/naname3108/student-dropout-prediction) | Early warning system that sorts students into dropout risk tiers (AUC 0.96) | R, logistic regression |
